@@ -62,3 +62,8 @@ The main idea is to force TigerVNC to accept connections only from
 [`-localhost`](https://tigervnc.org/doc/Xvnc.html) option. The client
 is then forced to build an ssh connection before reaching the server.
 
+In Windows, RealVNC does not support ssh tunnels natively. A common
+solution is using [`PuTTY`](https://www.chiark.greenend.org.uk/~sgtatham/putty/) to set up the tunnel before connecting to the
+server, as expained for instance
+[here](https://www.cs.uni-potsdam.de/ti/lehre/05-ALuP-I/anleitung_vncssh.html).
+
