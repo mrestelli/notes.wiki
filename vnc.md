@@ -14,6 +14,7 @@ tunneled through **ssh**.
 * [RealVNC client for Windows](https://www.realvnc.com/de/connect/download/viewer/)
 * [Short how-to](https://blog.linuxfabrik.ch/2017/07/remote-access-und-desktop-sharing-mit-tigervnc/)
 * [Gentoo docs for TigerVNC](https://wiki.gentoo.org/wiki/TigerVNC)
+* [Arch docs for TigerVNC](https://wiki.archlinux.org/title/TigerVNC)
 
 ## Basic setup
 
@@ -52,4 +53,12 @@ vncviewer <server-ip>:1
 ```
 or connecting to `<server-ip>:5901`.
  
+#### Using ssh tunnels for encryption
+
+A nice overview can be found [here](https://wiki.archlinux.org/title/TigerVNC#Accessing_vncserver_via_SSH_tunnels).
+
+The main idea is to force TigerVNC to accept connections only from
+`localhost`, using the
+[`-localhost`](https://tigervnc.org/doc/Xvnc.html) option. The client
+is then forced to build an ssh connection before reaching the server.
 
