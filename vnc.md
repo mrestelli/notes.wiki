@@ -1,0 +1,55 @@
+# VNC
+
+[Virtual Network Computing
+*(VNC)*](https://en.wikipedia.org/wiki/Virtual_Network_Computing) is a
+generic graphical desktop-sharing protocol, using a client-server
+model.
+
+The protocol itself does not include encryption, so it is often
+tunneled through **ssh**.
+
+## Main links
+
+* [TigerVNC](https://tigervnc.org/)
+* [RealVNC client for Windows](https://www.realvnc.com/de/connect/download/viewer/)
+* [Short how-to](https://blog.linuxfabrik.ch/2017/07/remote-access-und-desktop-sharing-mit-tigervnc/)
+* [Gentoo docs for TigerVNC](https://wiki.gentoo.org/wiki/TigerVNC)
+
+## Basic setup
+
+[TigerVNC](https://tigervnc.org/), available on gentoo, supports
+various use cases:
+* a specific users logs in into the server and either
+  - shares its session on a remote client
+  - starts new sessions on remote clients
+* the server supports remote sessions for multiple users
+
+### Users logs in and starts remote sessions
+
+Create a password with
+[`vncpasswd`](https://tigervnc.org/doc/vncpasswd.html).
+
+Edit then `~/.vnc/xstartup` to configure the windows manager for the
+VNC sessions; for instance use
+```
+#!/bin/sh
+
+unset SESSION_MANAGER
+unset DBUS_SESSION_BUS_ADDRESS
+i3 &
+```
+
+Finally, start the server with
+[`vncserver`](https://tigervnc.org/doc/vncserver.html):
+```
+vncserver :1
+```
+
+The client can now connect to this display: with 
+[`vncviewer`](https://tigervnc.org/doc/vncviewer.html) using
+```
+vncviewer <server-ip>:1
+```
+or connecting to `<server-ip>:5901`.
+ 
+
