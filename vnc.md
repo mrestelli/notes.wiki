@@ -40,7 +40,7 @@ i3 &
 ```
 
 Finally, start the server with
-[`vncserver`](https://tigervnc.org/doc/vncserver.html):
+[`vncserver`](https://tigervnc.org/doc/Xvnc.html):
 ```
 vncserver :1
 ```
