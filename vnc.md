@@ -25,6 +25,10 @@ various use cases:
   - starts new sessions on remote clients
 * the server supports remote sessions for multiple users
 
+Windows binaries for TigerVNC are available on
+[Sourceforge](https://sourceforge.net/projects/tigervnc/): simply
+download and execute `vncviewer64-1.12.0.exe`.
+
 ### Users logs in and starts remote sessions
 
 Create a password with
